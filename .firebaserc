@@ -1,0 +1,15 @@
+{
+  "projects": {
+    "default": "api-keys-461313"
+  },
+  "targets": {
+    "api-keys-461313": {
+      "hosting": {
+        "umkmpintar": [
+          "umkmpintar"
+        ]
+      }
+    }
+  },
+  "etags": {}
+}

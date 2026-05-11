@@ -1,0 +1,11 @@
+{
+  "name": "BisnisPintar AI",
+  "description": "Asisten AI cerdas untuk UMKM Indonesia, membantu manajemen tagihan, keuangan, pemasaran, dan strategi bisnis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "Gemini AI Integration",
+    "Professional Invoice Generation",
+    "Social Media Content Automation",
+    "Business Consulting Chatbot"
+  ]
+}
